@@ -24,7 +24,7 @@ we transform the OCL constraint specified on the UML metamodel into an OCL const
 
 The transformation is performed by declarative mappings : correspondence of metaclasse, role and navigations between UML and Java metamodel.
 
-=Constraints Generation code=
+# Constraints Generation code
 
 The metaprogram generated from OCL constraints expressed in Java metamodel use the introspection mechanism.
 
