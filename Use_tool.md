@@ -42,4 +42,4 @@ Here is a screenshot of the constraint and its abstract syntax tree (AST) after 
 
 ![](https://cloud.githubusercontent.com/assets/11457726/6689625/a63a23a6-ccbb-11e4-9a9d-d6df7890d765.png)
 
- 3. Consult the file constraint.java generated in the same directory as the mojart-read-only to see the result of the code generation
+ 3. Consult the file constraint.java generated in the same directory as the mojart-master to see the result of the code generation
