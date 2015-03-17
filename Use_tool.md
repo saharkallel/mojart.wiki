@@ -16,7 +16,7 @@ In the package mappings, mapping.xml is the file when we define the corresponden
 
 ## Generation Code tool
 
-Our tool is an executable Jar. This Jar contains the source code. It can be downloaded from source tab. It works on Linux and windows 7 OS.  
+Our tool is an executable Jar. This Jar contains the source code. It works on Linux and windows 7 OS.  
 
 The Jar will be downloded in a mojart-master folder. To use it, you should 
 
