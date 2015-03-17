@@ -7,7 +7,6 @@ These two metamodels are presented in *Approach* page.
 
 You can download this tool from :
 
-https://drive.google.com/folderview?id=0B0TsJhR3av4BNGtNVEZIVl9iWHM&usp=sharing.
 
 you should install eclipse, import the project and adjust the dependencies.(Right clic on the project, Build path, external libraries) the librairies are in the lib folder in the project.
 Finally you run Translator.java.
