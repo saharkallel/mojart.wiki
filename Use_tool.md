@@ -43,6 +43,6 @@ or double click in it (make sure that the double click launches the JDK and the 
 
 Here is a screenshot of the constraint and its abstract syntax tree (AST) after cliking on "Generate Java".
 
-https://drive.google.com/file/d/0B0TsJhR3av4BU0xaRUxEbmI0ZlE/view?usp=sharing
+![](https://cloud.githubusercontent.com/assets/11457726/6689625/a63a23a6-ccbb-11e4-9a9d-d6df7890d765.png)
 
 3. Consult the file constraint.java generated in the same directory as the mojart-read-only to see the result of the code generation
