@@ -7,6 +7,7 @@ These two metamodels are presented in *Approach* page.
 
 You can download this tool from :
 
+https://github.com/saharkallel/mojart.git and you find translator.zip
 
 you should install eclipse, import the project and adjust the dependencies.(Right clic on the project, Build path, external libraries) the librairies are in the lib folder in the project.
 Finally you run Translator.java.
