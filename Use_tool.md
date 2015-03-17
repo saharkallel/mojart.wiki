@@ -18,7 +18,7 @@ In the package mappings, mapping.xml is the file when we define the corresponden
 
 Our tool is an executable Jar. This Jar contains the source code. It can be downloaded from source tab. It works on Linux and windows 7 OS.  
 
-The Jar will be downloded in a mojart-read-only folder. To use it, you should 
+The Jar will be downloded in a mojart-master folder. To use it, you should 
 
 1. Run the jar with command line : java -jar mojart-master/MOJaRT.jar
 or double click in it (make sure that the double click launches the JDK and the .jar file is accessible in execution)
