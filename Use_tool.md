@@ -1,6 +1,6 @@
-## How to use our touls.
+# How to use our touls.
 
-# Transformer tool
+## Transformer tool
 
 This tool consists in transforming an architectural constraint expressed in UML metamodel to an architectural constraint expressd in Java metamodel.
 These two metamodels are presented in *Approach* page.
@@ -14,8 +14,7 @@ Finally you run Translator.java.
 
 In the package mappings, mapping.xml is the file when we define the correspondence betwwen UML and Java metamodels.
 
-
-# Generation Code tool
+## Generation Code tool
 
 Our tool is an executable Jar. This Jar contains the source code. It can be downloaded from source tab. It works on Linux and windows 7 OS.  
 
@@ -25,7 +24,6 @@ The Jar will be downloded in a mojart-read-only folder. To use it, you should
 or double click in it (make sure that the double click launches the JDK and the .jar file is accessible in execution)
 
 2. Click in the button "Generate Java". Our tool take as exmaple the Singleton pattern. Architecture constraint expressed in Java metamodel end defined by this pattern is:
-
 
 `context Class inv: `
  
@@ -39,7 +37,6 @@ or double click in it (make sure that the double click launches the JDK and the 
 
 `self.field->exists(f:Field|f.modifier=#public and f.modifier=#static and`
 `f.modifier=#final and f.type=self.name and f.value<>null).`
-
 
 Here is a screenshot of the constraint and its abstract syntax tree (AST) after cliking on "Generate Java".
 
